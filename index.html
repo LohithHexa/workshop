@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Option Selection Area -->
+        <div class="options-container" id="options-container">
+            <div class="welcome-header">
+                <h1>Welcome to InsureEase</h1>
+                <p>Your one-stop insurance solution</p>
+            </div>
+            
+            <div class="options-grid">
+                <div class="option-card" id="login-option">
+                    <div class="option-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h2>Login & Buy Policies</h2>
+                    <p>Access your account and explore insurance options</p>
+                </div>
+                
+                <div class="option-card" id="chatbot-option">
+                    <div class="option-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h2>Chat with Assistant</h2>
+                    <p>Get instant answers to your insurance questions</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Login & Policy Section -->
+        <div class="login-container hidden" id="login-container">
+            <div class="section-header">
+                <button class="back-button" id="back-from-login">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h2>Login & Buy Policies</h2>
+            </div>
+            
+            <div class="login-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" placeholder="Enter your username">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password">
+                </div>
+                
+                <button class="login-button" id="login-button">Login</button>
+            </div>
+            
+            <div class="policy-section hidden" id="policy-section">
+                <h3>Available Insurance Policies</h3>
+                
+                <div class="policy-cards">
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <h4>Auto Insurance</h4>
+                        <p>Comprehensive coverage for your vehicles</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                    
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h4>Home Insurance</h4>
+                        <p>Protect your home and belongings</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                    
+                    <div class="policy-card">
+                        <div class="policy-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h4>Health Insurance</h4>
+                        <p>Medical coverage for you and family</p>
+                        <button class="buy-button">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Chatbot Section -->
+        <div class="chat-container hidden" id="chat-container">
+            <div class="chat-header">
+                <div class="header-content">
+                    <button class="back-button" id="back-from-chat">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <div class="bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="header-text">
+                        <h1>Insurance Assistant</h1>
+                        <p>Ask me about policies, claims, and coverage</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        <p>Hello! I'm your insurance assistant. How can I help you today? You can ask me about policy coverage, claim procedures, or insurance products.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <textarea id="user-input" placeholder="Type your question here..." rows="1"></textarea>
+                <button id="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
