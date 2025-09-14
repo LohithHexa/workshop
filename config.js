@@ -2,7 +2,7 @@
 const CONFIG = {
     // API Key (in a real production environment, this should not be exposed in client-side code)
     // Use environment variables or a backend proxy instead
-    API_KEY: "AIzaSyAIOXEvmAL6miAiOkrGzURpRI4YxT6Jn3U",
+    API_KEY: "api key",
     
     // Model configuration
     MODEL: "gemini-2.0-flash",
